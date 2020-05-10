@@ -1,0 +1,26 @@
+# Guidelines
+
+Considering the performance(polymorphic capabilities) of this encoder i personally don't think that any rule based static detection mechanism can detect the binaries that are encoded with SGN. So, i am willing to give out the donation money for this project if any one can write a YARA rule that can detect every encoded output. So there are 3 main rules you need to consider while writing a YARA rule for getting the prize. 
+
+**1. Rule should be able to detect all possible outputs of the encoder.**
+Since encoder will encode every binary in a unique way, every output binary will be significantly different. Obviously for this rules to be successful it needs to be able to detect every possible output.
+
+**2. Rule should have a acceptable false/positive rate.**
+This encoder designed for offensive security related purposes such as making statically undetectable payloads. Another obvious criteria of success is the false positive rate while looking for those payloads. Because it needs to be usable in defensive products such as IDS, IPS, Anti Virus or network inspections. If rules triggers too much false alerts there is no point.
+
+**3. Rules should have acceptable performance**
+In order to be usable inside a defensive product rule also needs to be able to run without creating a major stall for the system. So try to avoid writing 20 pages long rules with lots of regex inside. 
+
+
+## Things to do BEFORE opening a issue
+
+Once you come up with a rule go ahead and test the rule with [yara_test.sh](https://github.com/EgeBalci/sgn/blob/master/test/yara_test.sh) script. This script will test your YARA rule if it can detect diffent variations of SGN encoded binaries. If your rule passes the test stages successfully then you need to check the false positive rate of your rule. For this step you can take advantage of the following platforms with YARA search capabilities. 
+
+* https://www.hybrid-analysis.com/yara-search
+* https://www.virustotal.com/
+
+If you believe your rule has a low F/P ratio then you can open a issue on this project with your rule and i will check the performance and decide if it is alienable.  
+
+
+
+ 
