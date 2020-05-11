@@ -17,6 +17,7 @@ In order to be usable inside a defensive product rule also needs to be able to r
 Once you come up with a rule go ahead and test the rule with [yara_test.sh](https://github.com/EgeBalci/sgn/blob/master/test/yara_test.sh) script. This script will test your YARA rule if it can detect diffent variations of SGN encoded binaries. If your rule passes the test stages successfully then you need to check the false positive rate of your rule. For this step you can take advantage of the following platforms with YARA search capabilities. 
 
 * https://www.hybrid-analysis.com/yara-search
+* https://www.joesandbox.com/yaraspaged/0
 * https://www.virustotal.com/
 
 If you believe your rule has a low F/P ratio then you can open a issue on this project with your rule and i will check the performance and decide if it is alienable.  
