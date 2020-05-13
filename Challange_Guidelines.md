@@ -1,6 +1,6 @@
 # Guidelines
 
-Considering the performance(polymorphic capabilities) of this encoder i personally don't think that any rule based static detection mechanism can detect the binaries that are encoded with SGN. So, i am willing to give out the donation money for this project if any one can write a YARA rule that can detect every encoded output. So there are 3 main rules you need to consider while writing a YARA rule for getting the prize. 
+Considering the performance(polymorphic capabilities) of this encoder i trust that no rule based static detection mechanism can detect the binaries that are encoded with SGN. So, i am willing to give out the donation money for this project if any one can write a YARA rule that can detect every encoded output. So there are 3 main rules you need to consider while writing a YARA rule for getting the prize. 
 
 **1. Rule should be able to detect all possible outputs of the encoder.**
 Since encoder will encode every binary in a unique way, every output binary will be significantly different. Obviously for this rules to be successful it needs to be able to detect every possible output.
@@ -14,13 +14,17 @@ In order to be usable inside a defensive product rule also needs to be able to r
 
 ## Things to do BEFORE opening a issue
 
-Once you come up with a rule go ahead and test the rule with [yara_test.sh](https://github.com/EgeBalci/sgn/blob/master/test/yara_test.sh) script. This script will test your YARA rule if it can detect diffent variations of SGN encoded binaries. If your rule passes the test stages successfully then you need to check the false positive rate of your rule. For this step you can take advantage of the following platforms with YARA search capabilities. 
+Once you come up with a rule go ahead and test the rule with [yara_test.sh](https://github.com/EgeBalci/sgn/blob/master/test/yara_test.sh) script. This script will test your YARA rule if it can detect different variations of SGN encoded binaries. 
+
+![script_success](https://i.imgur.com/Q0poWzs.png)
+
+If your rule passes the test stages successfully then you need to check the false positive rate of your rule. For this step you can take advantage of the following platforms with YARA search capabilities. 
 
 * https://www.hybrid-analysis.com/yara-search
 * https://www.joesandbox.com/yaraspaged/0
 * https://www.virustotal.com/
 
-If you believe your rule has a low F/P ratio then you can open a issue on this project with your rule and i will check the performance and decide if it is alienable.  
+If you believe your rule has a low F/P ratio then you can open a issue on this project with your rule and i will check the performance and decide if it is eligible.  
 
 
 
