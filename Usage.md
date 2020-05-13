@@ -4,29 +4,31 @@
 
 
 ```
-       __   _ __        __                               _
+       __   _ __        __                               _ 
   ___ / /  (_) /_____ _/ /____ _  ___ ____ _  ___  ___ _(_)
- (_-</ _ \/ /  '_/ _ `/ __/ _ `/ / _ `/ _ `/ / _ \/ _ `/ /
-/___/_//_/_/_/\_\\_,_/\__/\_,_/  \_, /\_,_/ /_//_/\_,_/_/
-========[Author:-Ege-Balcı-]====/___/=======v2.0.0=========
+ (_-</ _ \/ /  '_/ _ `/ __/ _ `/ / _ `/ _ `/ / _ \/ _ `/ / 
+/___/_//_/_/_/\_\\_,_/\__/\_,_/  \_, /\_,_/ /_//_/\_,_/_/  
+========[Author:-Ege-Balcı-]====/___/=======v2.0.0=========  
     ┻━┻ ︵ヽ(`Д´)ﾉ︵ ┻━┻           (ノ ゜Д゜)ノ ︵ 仕方がない
+
+Usage: sgn [OPTIONS] <FILE>
   -a int
-        Binary architecture (32/64) (default 32)
+    	Binary architecture (32/64) (default 32)
   -asci
-        Generates a full ASCI printable payload (takes very long time to bruteforce)
+    	Generates a full ASCI printable payload (takes very long time to bruteforce)
   -badchars string
-        Don't use specified bad characters given in hex format (\x00\x01\x02...)
+    	Don't use specified bad characters given in hex format (\x00\x01\x02...)
   -c int
-        Number of times to encode the binary (increases overall size) (default 1)
-  -i string
-        Input binary for encoding
+    	Number of times to encode the binary (increases overall size) (default 1)
+  -h	Print help
   -max int
-        Maximum number of bytes for obfuscation (default 50)
+    	Maximum number of bytes for obfuscation (default 50)
   -o string
-        Encoded output binary name
+    	Encoded output binary name
   -plain-decoder
-        Do not encode the decoder stub
+    	Do not encode the decoder stub
   -safe
-        Do not modify and register values
-  -v    Move verbose output
+    	Do not modify and register values
+  -v	Move verbose output
+
 ```
