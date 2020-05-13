@@ -24,7 +24,9 @@ If your rule passes the test stages successfully then you need to check the fals
 * https://www.joesandbox.com/yaraspaged/0
 * https://www.virustotal.com/
 
-If you believe your rule has a low F/P ratio then you can open a issue on this project with your rule and i will check the performance and decide if it is eligible.  
+If you believe your rule has a low F/P ratio then you can open a issue on this project with your rule and i will check the performance and decide if it is eligible. 
+
+Check out [***Current Donation Amount***](https://www.blockchain.com/tr/btc/address/1615NKMjpHShh3hWHrazWybgJxpqZgz4f2)
 
 
 
