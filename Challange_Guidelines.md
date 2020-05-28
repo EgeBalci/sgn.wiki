@@ -14,7 +14,7 @@ In order to be usable inside a defensive product rule also needs to be able to r
 
 ## Things to do BEFORE opening a issue
 
-Once you come up with a rule go ahead and test the rule with [yara_test.sh](https://github.com/EgeBalci/sgn/blob/master/test/yara_test.sh) script. This script will test your YARA rule if it can detect different variations of SGN encoded binaries. 
+First of all make sure that you are working with the latest version of the tool(latest commit). Once you come up with a rule go ahead and test the rule with [yara_test.sh](https://github.com/EgeBalci/sgn/blob/master/test/yara_test.sh) script. This script will test your YARA rule if it can detect different variations of SGN encoded binaries. 
 
 ![script_success](https://i.imgur.com/Q0poWzs.png)
 
